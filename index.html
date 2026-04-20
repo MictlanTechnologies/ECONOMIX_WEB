@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ECONOMIX — Controla tus finanzas personales</title>
+  <meta name="description" content="ECONOMIX es la app móvil de Mictlan Technologies que te ayuda a registrar ingresos, gastos, presupuestos y metas de ahorro de forma sencilla." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <div class="logo-icon">E</div>
+      ECONOMIX
+    </a>
+    <ul class="nav-links">
+      <li><a href="#problema">Problema</a></li>
+      <li><a href="#funciones">Funciones</a></li>
+      <li><a href="#como-funciona">Cómo funciona</a></li>
+      <li><a href="#videos">Videos</a></li>
+      <li><a href="#mictlan">Nosotros</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#descarga" class="btn btn-primary">Descargar App</a>
+    </div>
+    <div class="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu">
+  <button class="mobile-close" aria-label="Cerrar">✕</button>
+  <a href="#problema">Problema</a>
+  <a href="#funciones">Funciones</a>
+  <a href="#como-funciona">Cómo funciona</a>
+  <a href="#videos">Videos</a>
+  <a href="#mictlan">Nosotros</a>
+  <a href="#descarga" class="btn btn-primary">Descargar App</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="inicio">
+  <div class="hero-bg">
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+  </div>
+  <div class="hero-inner">
+    <!-- Left -->
+    <div class="hero-content reveal">
+      <div class="hero-badge">
+        <span class="pulse"></span>
+        Mictlan Technologies · Finanzas Personales
+      </div>
+      <h1 class="hero-title">
+        Domina tu<br/>
+        <span class="gradient-text">dinero</span>,<br/>
+        construye tu<br/>
+        futuro.
+      </h1>
+      <p class="hero-subtitle">
+        ECONOMIX es la aplicación móvil que te ayuda a registrar ingresos, controlar gastos,
+        crear presupuestos y alcanzar tus metas de ahorro — todo en un solo lugar, de forma sencilla.
+      </p>
+      <div class="hero-actions">
+        <a href="#descarga" class="btn btn-primary">
+          <span>📱</span> Descargar gratis
+        </a>
+        <a href="#funciones" class="btn btn-outline">Ver funciones</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num">36.9%</div>
+          <div class="hero-stat-label">estrés financiero<br/>en México</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">30.5%</div>
+          <div class="hero-stat-label">no cubre gastos<br/>sin endeudarse</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">46.8%</div>
+          <div class="hero-stat-label">no lleva registro<br/>de su dinero</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Phone mockup -->
+    <div class="hero-visual reveal reveal-delay-2">
+      <div class="phone-wrapper">
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="phone-header">
+              <div>
+                <div class="phone-greeting">Bienvenido 👋</div>
+                <div class="phone-name">Carlos M.</div>
+              </div>
+              <div class="phone-avatar">CM</div>
+            </div>
+            <div class="phone-balance-card">
+              <div class="balance-label">Balance total</div>
+              <div class="balance-amount">$12,480</div>
+              <div class="balance-sub">↑ +8.3% este mes</div>
+            </div>
+            <div class="phone-row">
+              <div class="phone-mini-card">
+                <div class="mini-icon">💰</div>
+                <div class="mini-label">Ingresos</div>
+                <div class="mini-val green">$18,500</div>
+              </div>
+              <div class="phone-mini-card">
+                <div class="mini-icon">💸</div>
+                <div class="mini-label">Gastos</div>
+                <div class="mini-val red">$6,020</div>
+              </div>
+            </div>
+            <div class="phone-chart-bar">
+              <div class="bar" style="height:60%"></div>
+              <div class="bar accent" style="height:40%"></div>
+              <div class="bar" style="height:80%"></div>
+              <div class="bar accent" style="height:55%"></div>
+              <div class="bar" style="height:70%"></div>
+              <div class="bar accent" style="height:90%"></div>
+            </div>
+            <div class="phone-tx">
+              <div class="tx-item">
+                <div class="tx-icon">🛒</div>
+                <div>
+                  <div class="tx-name">Supermercado</div>
+                  <div class="tx-cat">Alimentación</div>
+                </div>
+                <div class="tx-amount neg">-$850</div>
+              </div>
+              <div class="tx-item">
+                <div class="tx-icon">💼</div>
+                <div>
+                  <div class="tx-name">Salario</div>
+                  <div class="tx-cat">Ingreso</div>
+                </div>
+                <div class="tx-amount pos">+$9,500</div>
+              </div>
+              <div class="tx-item">
+                <div class="tx-icon">🎯</div>
+                <div>
+                  <div class="tx-name">Meta ahorro</div>
+                  <div class="tx-cat">Vacaciones</div>
+                </div>
+                <div class="tx-amount pos">$2,400</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Floating cards -->
+        <div class="float-card float-card-1">
+          <div class="fc-label">Meta cumplida 🎉</div>
+          <div class="fc-val green">Fondo emergencia</div>
+        </div>
+        <div class="float-card float-card-2">
+          <div class="fc-label">Presupuesto restante</div>
+          <div class="fc-val">$3,200 / $5,000</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROBLEMA ===== -->
+<section class="problem-section" id="problema">
+  <div class="container">
+    <div class="reveal text-center">
+      <div class="section-tag"><span class="dot"></span>El problema real</div>
+      <h2 class="section-title">México tiene un reto <span>financiero</span> urgente</h2>
+      <p class="section-subtitle">
+        La ENSAFI 2023 revela que millones de mexicanos enfrentan desorden financiero en su vida cotidiana,
+        especialmente jóvenes de 18 a 29 años.
+      </p>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-card reveal reveal-delay-1">
+        <div class="stat-number" data-target="36.9" data-suffix="%">36.9%</div>
+        <div class="stat-desc">de la población presentó un nivel <strong>alto de estrés financiero</strong></div>
+        <div class="stat-source">ENSAFI 2023</div>
+      </div>
+      <div class="stat-card reveal reveal-delay-2">
+        <div class="stat-number" data-target="30.5" data-suffix="%">30.5%</div>
+        <div class="stat-desc">no tuvo dinero suficiente para cubrir sus gastos <strong>sin endeudarse</strong></div>
+        <div class="stat-source">ENSAFI 2023</div>
+      </div>
+      <div class="stat-card reveal reveal-delay-3">
+        <div class="stat-number" data-target="46.8" data-suffix="%">46.8%</div>
+        <div class="stat-desc">no realiza ningún tipo de <strong>registro o control</strong> de sus gastos</div>
+        <div class="stat-source">ENSAFI 2023</div>
+      </div>
+    </div>
+
+    <div class="problem-content">
+      <div class="problem-text reveal">
+        <h3>Los jóvenes son los más vulnerables</h3>
+        <p>
+          En el grupo de 18 a 29 años, el 28.6% se atrasó en el pago de algún préstamo o crédito.
+          Esta generación necesita herramientas digitales simples que los acompañen desde el inicio
+          de su vida financiera.
+        </p>
+        <p>
+          La CONDUSEF señala que llevar un registro previo y detallado de ingresos y gastos permite
+          conocer las posibilidades de ahorro y tener un mejor control del dinero. ECONOMIX nace
+          exactamente para eso.
+        </p>
+        <a href="#funciones" class="btn btn-primary" style="margin-top:8px;">
+          Ver la solución →
+        </a>
+      </div>
+      <div class="foda-grid reveal reveal-delay-2">
+        <div class="foda-card f">
+          <div class="foda-letter">F</div>
+          <div class="foda-word">Fortalezas</div>
+          <ul>
+            <li>App sencilla y accesible</li>
+            <li>Módulos bien definidos</li>
+            <li>Diseño orientado a jóvenes</li>
+          </ul>
+        </div>
+        <div class="foda-card o">
+          <div class="foda-letter">O</div>
+          <div class="foda-word">Oportunidades</div>
+          <ul>
+            <li>Alta demanda en jóvenes</li>
+            <li>Chatbot con IA integrado</li>
+            <li>Plataforma Android masiva</li>
+          </ul>
+        </div>
+        <div class="foda-card d">
+          <div class="foda-letter">D</div>
+          <div class="foda-word">Debilidades</div>
+          <ul>
+            <li>Depende de registros del usuario</li>
+            <li>Proyecto en desarrollo activo</li>
+          </ul>
+        </div>
+        <div class="foda-card a">
+          <div class="foda-letter">A</div>
+          <div class="foda-word">Amenazas</div>
+          <ul>
+            <li>Competencia ya posicionada</li>
+            <li>Seguridad de datos crítica</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FUNCIONES ===== -->
+<section class="features-section" id="funciones">
+  <div class="container">
+    <div class="reveal text-center">
+      <div class="section-tag"><span class="dot"></span>Funcionalidades</div>
+      <h2 class="section-title">Todo lo que necesitas para <span>administrar</span> tu dinero</h2>
+      <p class="section-subtitle">
+        ECONOMIX reúne en una sola app todas las herramientas esenciales para tomar el control de tus finanzas personales.
+      </p>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card reveal reveal-delay-1">
+        <div class="feature-glow"></div>
+        <div class="feature-icon">💰</div>
+        <h3>Registro de Ingresos</h3>
+        <p>Registra, consulta, edita y elimina tus fuentes de ingreso: salario, becas, apoyos o cualquier entrada de dinero.</p>
+        <span class="feature-tag">Gestión completa</span>
+      </div>
+      <div class="feature-card reveal reveal-delay-2">
+        <div class="feature-glow"></div>
+        <div class="feature-icon">💸</div>
+        <h3>Control de Gastos</h3>
+        <p>Lleva un seguimiento detallado de tus gastos por categoría. Identifica en qué se va tu dinero día con día.</p>
+        <span class="feature-tag">Por categorías</span>
+      </div>
+      <div class="feature-card reveal reveal-delay-3">
+        <div class="feature-glow"></div>
+        <div class="feature-icon">📊</div>
+        <h3>Presupuestos</h3>
+        <p>Crea presupuestos por categoría y compara lo planeado vs lo gastado. Mantén el control sin sorpresas.</p>
+        <span class="feature-tag">Planificación</span>
+      </div>
+      <div class="feature-card reveal reveal-delay-1">
+        <div class="feature-glow"></div>
+        <div class="feature-icon">🎯</div>
+        <h3>Metas de Ahorro</h3>
+        <p>Define metas de ahorro, registra tus avances y visualiza tu progreso. Cada pequeño paso cuenta.</p>
+        <span class="feature-tag">Metas personales</span>
+      </div>
+      <div class="feature-card reveal reveal-delay-2">
+        <div class="feature-glow"></div>
+        <div class="feature-icon">📈</div>
+        <h3>Gráficas y Reportes</h3>
+        <p>Visualiza tu situación financiera con gráficas de barras y pastel. Entiende tu dinero de un vistazo.</p>
+        <span class="feature-tag">Visualización</span>
+      </div>
+      <div class="feature-card reveal reveal-delay-3">
+        <div class="feature-glow"></div>
+        <div class="feature-icon">🤖</div>
+        <h3>Chatbot con IA</h3>
+        <p>Un asistente inteligente integrado en la app que te orienta sobre finanzas y te ayuda a usar ECONOMIX.</p>
+        <span class="feature-tag">Inteligencia artificial</span>
+      </div>
+      <div class="feature-card reveal reveal-delay-1">
+        <div class="feature-glow"></div>
+        <div class="feature-icon">🔔</div>
+        <h3>Alertas Inteligentes</h3>
+        <p>Recibe avisos cuando excedas un presupuesto, te acerques a un límite o alcances una meta de ahorro.</p>
+        <span class="feature-tag">Notificaciones</span>
+      </div>
+      <div class="feature-card reveal reveal-delay-2">
+        <div class="feature-glow"></div>
+        <div class="feature-icon">🏷️</div>
+        <h3>Etiquetas y Filtros</h3>
+        <p>Organiza y filtra tu información por categorías, etiquetas y periodos. Encuentra lo que necesitas al instante.</p>
+        <span class="feature-tag">Organización</span>
+      </div>
+      <div class="feature-card reveal reveal-delay-3">
+        <div class="feature-glow"></div>
+        <div class="feature-icon">🔐</div>
+        <h3>Seguridad 2FA</h3>
+        <p>Protege tu cuenta con doble factor de autenticación compatible con Google Authenticator. Tu dinero, seguro.</p>
+        <span class="feature-tag">Seguridad avanzada</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CÓMO FUNCIONA ===== -->
+<section class="how-section" id="como-funciona">
+  <div class="container">
+    <div class="reveal text-center">
+      <div class="section-tag"><span class="dot"></span>Proceso</div>
+      <h2 class="section-title">¿Cómo <span>funciona</span> ECONOMIX?</h2>
+      <p class="section-subtitle">
+        En cuatro pasos sencillos empieza a tomar el control total de tus finanzas personales.
+      </p>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-card reveal reveal-delay-1">
+        <div class="step-number">1</div>
+        <h3>Crea tu cuenta</h3>
+        <p>Regístrate con tu correo y contraseña. Tu información está protegida con autenticación segura y 2FA.</p>
+      </div>
+      <div class="step-card reveal reveal-delay-2">
+        <div class="step-number">2</div>
+        <h3>Registra tus movimientos</h3>
+        <p>Agrega tus ingresos y gastos por categoría. Crea presupuestos y define tus metas de ahorro.</p>
+      </div>
+      <div class="step-card reveal reveal-delay-3">
+        <div class="step-number">3</div>
+        <h3>Visualiza tu situación</h3>
+        <p>Consulta gráficas y resúmenes que te muestran exactamente en qué gastas y cuánto puedes ahorrar.</p>
+      </div>
+      <div class="step-card reveal reveal-delay-4">
+        <div class="step-number">4</div>
+        <h3>Toma mejores decisiones</h3>
+        <p>Con el chatbot IA y las alertas, recibe orientación personalizada para mejorar tus hábitos financieros.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VIDEOS ===== -->
+<section class="video-section" id="videos">
+  <div class="container">
+    <div class="reveal text-center">
+      <div class="section-tag"><span class="dot"></span>Educación financiera</div>
+      <h2 class="section-title">Aprende sobre <span>finanzas</span> e ingresos</h2>
+      <p class="section-subtitle">
+        Videos educativos sobre conceptos básicos de economía, manejo del dinero y cómo sacarle el máximo provecho a ECONOMIX.
+      </p>
+    </div>
+
+    <div class="video-grid">
+      <!-- Video 1: slot con video real si existe -->
+      <div class="video-card reveal reveal-delay-1">
+        <div class="video-thumb">
+          <div class="video-placeholder-bg">
+            <div class="video-placeholder-icon">💡</div>
+          </div>
+          <div class="video-overlay"></div>
+          <div class="video-play-btn" role="button" aria-label="Reproducir video">▶</div>
+          <div class="video-coming-tag">Próximamente</div>
+        </div>
+        <div class="video-info">
+          <div class="video-category">Conceptos básicos</div>
+          <div class="video-title">¿Qué es un ingreso y cómo administrarlo?</div>
+          <div class="video-desc">Aprende a identificar tus fuentes de ingreso y cómo registrarlas correctamente en ECONOMIX.</div>
+        </div>
+      </div>
+
+      <!-- Video 2 -->
+      <div class="video-card reveal reveal-delay-2">
+        <div class="video-thumb">
+          <div class="video-placeholder-bg">
+            <div class="video-placeholder-icon">📊</div>
+          </div>
+          <div class="video-overlay"></div>
+          <div class="video-play-btn" role="button" aria-label="Reproducir video">▶</div>
+          <div class="video-coming-tag">Próximamente</div>
+        </div>
+        <div class="video-info">
+          <div class="video-category">Presupuesto</div>
+          <div class="video-title">Cómo crear un presupuesto personal efectivo</div>
+          <div class="video-desc">Guía paso a paso para establecer categorías, asignar montos y no pasarte del presupuesto.</div>
+        </div>
+      </div>
+
+      <!-- Video 3 -->
+      <div class="video-card reveal reveal-delay-3">
+        <div class="video-thumb">
+          <div class="video-placeholder-bg">
+            <div class="video-placeholder-icon">🎯</div>
+          </div>
+          <div class="video-overlay"></div>
+          <div class="video-play-btn" role="button" aria-label="Reproducir video">▶</div>
+          <div class="video-coming-tag">Próximamente</div>
+        </div>
+        <div class="video-info">
+          <div class="video-category">Ahorro</div>
+          <div class="video-title">El hábito del ahorro: pequeños pasos, grandes resultados</div>
+          <div class="video-desc">Estrategias prácticas para empezar a ahorrar desde hoy, sin importar cuánto ganes.</div>
+        </div>
+      </div>
+
+      <!-- Video 4 -->
+      <div class="video-card reveal reveal-delay-1">
+        <div class="video-thumb">
+          <div class="video-placeholder-bg">
+            <div class="video-placeholder-icon">📉</div>
+          </div>
+          <div class="video-overlay"></div>
+          <div class="video-play-btn" role="button" aria-label="Reproducir video">▶</div>
+          <div class="video-coming-tag">Próximamente</div>
+        </div>
+        <div class="video-info">
+          <div class="video-category">Gastos</div>
+          <div class="video-title">Cómo identificar y eliminar gastos innecesarios</div>
+          <div class="video-desc">Aprende a categorizar tus gastos y detectar cuáles puedes reducir para mejorar tu salud financiera.</div>
+        </div>
+      </div>
+
+      <!-- Video 5 -->
+      <div class="video-card reveal reveal-delay-2">
+        <div class="video-thumb">
+          <div class="video-placeholder-bg">
+            <div class="video-placeholder-icon">🏦</div>
+          </div>
+          <div class="video-overlay"></div>
+          <div class="video-play-btn" role="button" aria-label="Reproducir video">▶</div>
+          <div class="video-coming-tag">Próximamente</div>
+        </div>
+        <div class="video-info">
+          <div class="video-category">Economía básica</div>
+          <div class="video-title">Conceptos básicos de economía personal para jóvenes</div>
+          <div class="video-desc">Inflación, interés, deuda y ahorro explicados de forma simple para que tomes mejores decisiones.</div>
+        </div>
+      </div>
+
+      <!-- Video 6 -->
+      <div class="video-card reveal reveal-delay-3">
+        <div class="video-thumb">
+          <div class="video-placeholder-bg">
+            <div class="video-placeholder-icon">🤖</div>
+          </div>
+          <div class="video-overlay"></div>
+          <div class="video-play-btn" role="button" aria-label="Reproducir video">▶</div>
+          <div class="video-coming-tag">Próximamente</div>
+        </div>
+        <div class="video-info">
+          <div class="video-category">Tutorial ECONOMIX</div>
+          <div class="video-title">Tour completo por la app: todas las funciones</div>
+          <div class="video-desc">Recorrido completo por cada módulo de ECONOMIX: registro, gráficas, chatbot IA y más.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MICTLAN / NOSOTROS ===== -->
+<section class="about-section" id="mictlan">
+  <div class="container">
+    <div class="reveal text-center">
+      <div class="section-tag"><span class="dot"></span>Quiénes somos</div>
+      <h2 class="section-title">Detrás de ECONOMIX: <span>Mictlan Technologies</span></h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="reveal">
+        <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:20px;">
+          <strong style="color:var(--text-primary);">Mictlan Technologies</strong> es una empresa orientada al desarrollo de software
+          que crea soluciones útiles para necesidades reales. Nuestra identidad nace del aprendizaje
+          constante, la honestidad y el compromiso con quienes confían en nuestro trabajo.
+        </p>
+        <p style="color:var(--text-secondary);line-height:1.8;margin-bottom:24px;">
+          <em>"Siempre un paso adelante, de las nuevas tecnologías"</em>
+        </p>
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:16px;">
+            <strong>🎯 Misión</strong>
+            <p style="font-size:0.85rem;color:var(--text-secondary);margin-top:4px;">
+              Desarrollar soluciones móviles que satisfagan las necesidades de los usuarios, garantizando el cumplimiento de los objetivos técnicos y la viabilidad comercial de cada proyecto.
+            </p>
+          </div>
+          <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:16px;">
+            <strong>🔭 Visión</strong>
+            <p style="font-size:0.85rem;color:var(--text-secondary);margin-top:4px;">
+              Ser una empresa de desarrollo de software confiable y competitiva, capaz de ofrecer soluciones prácticas manteniéndose en constante actualización tecnológica.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-2">
+        <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:20px;">Nuestros valores</h3>
+        <div class="about-values">
+          <div class="value-item">
+            <div class="value-icon">🤝</div>
+            <div class="value-name">Confianza</div>
+            <div class="value-desc">Trabajo serio, claro y bien realizado para generar seguridad en nuestros clientes.</div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">🔍</div>
+            <div class="value-name">Transparencia</div>
+            <div class="value-desc">Trato honesto para mantener confianza en cada proyecto.</div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">✅</div>
+            <div class="value-name">Responsabilidad</div>
+            <div class="value-desc">Cumplimos lo acordado en tiempos de entrega y calidad del producto.</div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">🔄</div>
+            <div class="value-name">Adaptabilidad</div>
+            <div class="value-desc">Capacidad de ajustarnos a distintas situaciones y resolver el problema planteado.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TECH STACK ===== -->
+<section class="tech-section">
+  <div class="container">
+    <div class="reveal text-center">
+      <div class="section-tag"><span class="dot"></span>Tecnología</div>
+      <h2 class="section-title">Construido con tecnología <span>sólida</span></h2>
+      <p class="section-subtitle">
+        Una arquitectura cliente-servidor robusta que garantiza seguridad, velocidad y escalabilidad.
+      </p>
+    </div>
+    <div class="tech-pills reveal reveal-delay-1">
+      <div class="tech-pill"><span class="pill-icon">📱</span> Android Studio</div>
+      <div class="tech-pill"><span class="pill-icon">☕</span> Java</div>
+      <div class="tech-pill"><span class="pill-icon">🖥️</span> Spring Boot</div>
+      <div class="tech-pill"><span class="pill-icon">🗄️</span> MySQL</div>
+      <div class="tech-pill"><span class="pill-icon">🔗</span> API REST</div>
+      <div class="tech-pill"><span class="pill-icon">🛡️</span> JWT + 2FA</div>
+      <div class="tech-pill"><span class="pill-icon">🤖</span> IA Chatbot</div>
+      <div class="tech-pill"><span class="pill-icon">📦</span> Maven</div>
+      <div class="tech-pill"><span class="pill-icon">🐙</span> GitHub</div>
+      <div class="tech-pill"><span class="pill-icon">🔒</span> HTTPS</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta-section" id="descarga">
+  <div class="container" style="position:relative;z-index:1;">
+    <div class="reveal">
+      <div class="section-tag" style="margin:0 auto 20px;"><span class="dot"></span>Empieza hoy</div>
+      <h2 class="section-title">
+        Tu bienestar financiero<br/>
+        comienza con <span class="gradient-text">ECONOMIX</span>
+      </h2>
+      <p class="section-subtitle">
+        Únete a los jóvenes que ya tomaron el control de su dinero. Descarga la app gratis y empieza a construir mejores hábitos financieros desde hoy.
+      </p>
+      <div class="cta-actions">
+        <a href="#" class="btn btn-green">
+          <span>📲</span> Disponible en Android
+        </a>
+        <a href="#videos" class="btn btn-outline">
+          <span>▶</span> Ver videos educativos
+        </a>
+      </div>
+      <p style="margin-top:24px;font-size:0.8rem;color:var(--text-muted);">
+        Desarrollado por Mictlan Technologies · Proyecto ECONOMIX 2025
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="nav-logo">
+        <div class="logo-icon">E</div>
+        ECONOMIX
+      </div>
+      <p>
+        Aplicación móvil para la administración de finanzas personales. Desarrollada por Mictlan Technologies para apoyar a jóvenes a tomar el control de su dinero.
+      </p>
+    </div>
+    <div class="footer-col">
+      <h4>App</h4>
+      <a href="#funciones">Funciones</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#descarga">Descargar</a>
+      <a href="#videos">Videos</a>
+    </div>
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <a href="#mictlan">Mictlan Technologies</a>
+      <a href="#mictlan">Misión y Visión</a>
+      <a href="#mictlan">Valores</a>
+    </div>
+    <div class="footer-col">
+      <h4>Tecnología</h4>
+      <a href="#problema">El problema</a>
+      <a href="#">Seguridad</a>
+      <a href="#">Android</a>
+      <a href="#">Backend Spring Boot</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Mictlan Technologies. Todos los derechos reservados.</span>
+    <span>ECONOMIX — Siempre un paso adelante, de las nuevas tecnologías</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
