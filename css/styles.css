@@ -348,7 +348,8 @@ ul { list-style: none; }
 .stat-source { font-size: 0.72rem; color: var(--text-muted); margin-top: 8px; }
 
 .problem-content {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-top: 60px;
+  display: grid; grid-template-columns: 1fr; gap: 40px; align-items: center; margin-top: 60px;
+  max-width: 720px; margin-left: auto; margin-right: auto;
 }
 .problem-text h3 { font-size: 1.6rem; font-weight: 700; margin-bottom: 16px; }
 .problem-text p { color: var(--text-secondary); line-height: 1.8; margin-bottom: 16px; }
@@ -500,24 +501,6 @@ ul { list-style: none; }
 .value-icon { font-size: 1.2rem; margin-bottom: 6px; }
 .value-name { font-size: 0.85rem; font-weight: 700; margin-bottom: 4px; }
 .value-desc { font-size: 0.75rem; color: var(--text-muted); }
-.foda-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.foda-card {
-  border-radius: var(--radius-md);
-  padding: 20px;
-  border: 1px solid var(--border);
-}
-.foda-card.f { background: rgba(78,219,229,0.08); border-color: rgba(78,219,229,0.3); }
-.foda-card.o { background: rgba(82,212,163,0.08); border-color: rgba(82,212,163,0.3); }
-.foda-card.d { background: rgba(243,211,115,0.08); border-color: rgba(243,211,115,0.3); }
-.foda-card.a { background: rgba(255,107,107,0.1); border-color: rgba(255,107,107,0.3); }
-.foda-letter { font-size: 1.8rem; font-weight: 900; margin-bottom: 4px; }
-.foda-card.f .foda-letter { color: var(--primary-light); }
-.foda-card.o .foda-letter { color: var(--accent-green); }
-.foda-card.d .foda-letter { color: var(--accent-gold); }
-.foda-card.a .foda-letter { color: var(--accent-pink); }
-.foda-word { font-size: 0.75rem; font-weight: 600; color: var(--text-muted); margin-bottom: 8px; }
-.foda-card ul { padding-left: 14px; list-style: disc; }
-.foda-card li { font-size: 0.78rem; color: var(--text-secondary); margin-bottom: 4px; line-height: 1.4; }
 
 /* ===== TECH STACK ===== */
 .tech-section { padding: 80px 24px; }
@@ -618,7 +601,6 @@ footer {
   .footer-inner { grid-template-columns: 1fr; }
   .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
   .about-values { grid-template-columns: 1fr; }
-  .foda-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 480px) {
   .steps-grid { grid-template-columns: 1fr; }
